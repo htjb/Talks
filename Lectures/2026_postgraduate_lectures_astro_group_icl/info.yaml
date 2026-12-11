@@ -1,0 +1,11 @@
+type: lecture
+date: "2026"
+event: "Postgraduate Lecture Series"
+location: "Astrophysics Group, Imperial College London"
+talks:
+  - title: "21-cm Cosmology"
+    sub_files:
+      - label: "Modelling the 21-cm Cosmology"
+        file: "postgrad-lecture1.pdf"
+      - label: "Observing the 21-cm Cosmology"
+        file: "postgrad-lecture2.pdf"
