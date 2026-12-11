@@ -316,7 +316,7 @@
         - [Simulation Based Inference for Astrophysics and Cosmology](https://github.com/htjb/Talks/raw/master/Lectures/2026_mphil-data-intensive/Lecture-16-2026.pptx)
     - [Code Examples](https://github.com/htjb/Talks/tree/master/Lectures/2026_mphil-data-intensive/../mphil-lecture-examples)
 
-1. 21-cm Cosmology
+1. 21-cm Cosmology (2 Lectures, 4 hours)
     - Postgraduate Lecture Series
     - Astrophysics Group, Imperial College London
     - Lectures:
