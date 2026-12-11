@@ -1,0 +1,8 @@
+type: talk
+date: "2026-12"
+event: "21-cm Cosmology Workshop 2026 & Tianlai Collaboration Meeting"
+location: "Qianhai, Shenzhen, China"
+talks:
+  - title: "Progress with REACH: jointly modelling the beam, foregrounds and 21-cm signal"
+    invited: true
+    pdf: "bevins_beam_emulation.pdf"

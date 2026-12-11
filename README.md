@@ -1,5 +1,12 @@
 # Talks
 
+1. Progress with REACH: jointly modelling the beam, foregrounds and 21-cm signal
+    - 21-cm Cosmology Workshop 2026 & Tianlai Collaboration Meeting
+    - Qianhai, Shenzhen, China
+    - Invited
+    - [PDF](https://github.com/htjb/Talks/raw/master/Talks/2026-12_Tianlai/bevins_beam_emulation.pdf)
+    - December 2026
+
 1. Emulating the REACH dipole beam pattern
     - REACH Annual Meeting 2026
     - University of Malta, Malta
@@ -308,6 +315,13 @@
         - [Signal Emulation for Astrophysics and Cosmology](https://github.com/htjb/Talks/raw/master/Lectures/2026_mphil-data-intensive/Lecture-15-2026.pptx)
         - [Simulation Based Inference for Astrophysics and Cosmology](https://github.com/htjb/Talks/raw/master/Lectures/2026_mphil-data-intensive/Lecture-16-2026.pptx)
     - [Code Examples](https://github.com/htjb/Talks/tree/master/Lectures/2026_mphil-data-intensive/../mphil-lecture-examples)
+
+1. 21-cm Cosmology
+    - Postgraduate Lecture Series
+    - Astrophysics Group, Imperial College London
+    - Lectures:
+        - [Modelling the 21-cm Cosmology](https://github.com/htjb/Talks/raw/master/Lectures/2026_postgraduate_lectures_astro_group_icl/postgrad-lecture1.pdf)
+        - [Observing the 21-cm Cosmology](https://github.com/htjb/Talks/raw/master/Lectures/2026_postgraduate_lectures_astro_group_icl/postgrad-lecture2.pdf)
 
 1. Data Driven Radio Astronomy in the SKA era (2 Lectures)
     - Minor Module 2025
